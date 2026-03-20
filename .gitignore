@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Videos — too large for GitHub (host on YouTube instead)
+public/*.mov
+public/*.MP4
+public/*.mp4
