@@ -19,14 +19,18 @@ export default function Navbar() {
       background: "rgba(247,244,239,0.95)",
       backdropFilter: "blur(14px)",
     }}>
-      <span style={{
-        fontFamily: "'DM Sans', sans-serif",
-        fontWeight: 300,
-        fontSize: "0.7rem",
-        letterSpacing: "0.38em",
-        textTransform: "uppercase",
-        color: theme.ink,
-      }}>
+      <span
+        translate="no"
+        spellCheck={false}
+        style={{
+          fontFamily: "'DM Sans', sans-serif",
+          fontWeight: 300,
+          fontSize: "0.7rem",
+          letterSpacing: "0.38em",
+          textTransform: "uppercase",
+          color: theme.ink,
+        }}
+      >
         dinairfilms
       </span>
 

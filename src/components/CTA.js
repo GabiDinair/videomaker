@@ -26,7 +26,7 @@ export default function CTA() {
           fontWeight: 300, color: theme.cream,
           lineHeight: 1.15, marginBottom: "2.5rem",
         }}>
-          Vamos contar <br />
+          Vamos contar{" "}
           <em style={{ color: theme.accent }}>a sua história?</em>
         </h2>
 
@@ -58,7 +58,7 @@ export default function CTA() {
             onMouseLeave={e => (e.currentTarget.style.color = "rgba(247,244,239,0.45)")}
           >
             <IconInstagram />
-            dinairfilms
+            <span translate="no" spellCheck={false}>dinairfilms</span>
           </a>
         </div>
       </div>
