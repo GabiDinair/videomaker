@@ -5,8 +5,7 @@ const portfolioItems = [
     title: "O Patriarca",
     description: "A celebração de uma vida inteira cercada de quem mais ama. Um encontro de gerações, risadas e emoção pura.",
     thumbnail: "https://images.unsplash.com/photo-1501139083538-0139583c060f?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/cb77rsbln6g",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1M2pwnDQMRwd0JPDNHwZ3I1YBdpFtItSu/preview",
   },
   {
     id: 2,
@@ -14,8 +13,7 @@ const portfolioItems = [
     title: "Chegada ao Mundo",
     description: "O primeiro choro, o primeiro olhar. O momento em que tudo muda e uma família se expande.",
     thumbnail: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/8l79wiNUVC4",
-    short: false,
+    videoUrl: "https://drive.google.com/file/d/15FE4Ug2J2vCQ7HGtc6amobF-Ssrr6aLb/preview",
   },
   {
     id: 3,
@@ -23,8 +21,7 @@ const portfolioItems = [
     title: "Laços Eternos",
     description: "Um retrato íntimo do amor que só existe entre família — nos olhares, nos gestos e nos silêncios.",
     thumbnail: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/4mHMHy7mIag",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1lgmJqzi7DxORoYktowvMskrftrDpH3iC/preview",
   },
   {
     id: 4,
@@ -32,8 +29,7 @@ const portfolioItems = [
     title: "Sim, para Sempre",
     description: "A surpresa, as lágrimas, o amor. Uma proposta guardada em imagens para a eternidade.",
     thumbnail: "https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/4mT46qNU5zo",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1RnBtOBJEY9pvlDmShrYhLVh1aPS5Pwip/preview",
   },
   {
     id: 5,
@@ -41,8 +37,7 @@ const portfolioItems = [
     title: "Nova Coleção",
     description: "Cada peça contada visualmente com elegância. Um editorial que transforma tecido em narrativa.",
     thumbnail: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/AgVqEzpOC5A",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1NJresoGb6h9ceTMs1n6T9Pfigjy4-byg/preview",
   },
   {
     id: 6,
@@ -50,8 +45,7 @@ const portfolioItems = [
     title: "Liberdade e Beleza",
     description: "A majestade dos cavalos capturada com sensibilidade — força, elegância e natureza em um só frame.",
     thumbnail: "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/wSG521hkC20",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1-n6FntLvZoDSnhwRuzMSbYBa9C1mNdqm/preview",
   },
   {
     id: 7,
@@ -59,17 +53,15 @@ const portfolioItems = [
     title: "Ciência e Conexão",
     description: "Um encontro de mentes e afetos. Conteúdo que comunica com seriedade e humanidade.",
     thumbnail: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/mcDyYtySpcw",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1djIRcFz_3IchNtNDz5uq9ZpAUGJ8fiq3/preview",
   },
   {
     id: 8,
     category: "Música",
-    title: "Sinfonia Visual",
+    title: "Sinfonia",
     description: "O encontro de bandas e orquestras cristãs — fé, arte e comunhão em cada frame.",
     thumbnail: "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/R-pYMnvoytk",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/1QL0RdyaPdv4yZTpHQ5eUsTNDqHA5hIgd/preview",
   },
   {
     id: 9,
@@ -77,8 +69,7 @@ const portfolioItems = [
     title: "Arte na Gastronomia",
     description: "Conteúdo visual que desperta o apetite e encanta o paladar antes mesmo do primeiro sabor.",
     thumbnail: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=750&fit=crop&q=80",
-    videoUrl: "https://www.youtube.com/embed/OLjDAlCOiHQ",
-    short: true,
+    videoUrl: "https://drive.google.com/file/d/12u39S-3WtPHyW_EYF-ONuf2oHlXko9bD/preview",
   },
 ];
 

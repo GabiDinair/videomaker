@@ -137,6 +137,30 @@ export default function GlobalStyles() {
         border-radius: 6px; overflow: hidden;
         animation: slideUp 0.35s cubic-bezier(.4,0,.2,1);
       }
+      @media (max-width: 768px) {
+        .modal-backdrop {
+          padding: 0;
+          align-items: stretch;
+        }
+        .modal-box {
+          width: 100%; max-width: 100%;
+          border-radius: 0;
+          height: 100dvh;
+          display: flex; flex-direction: column;
+          overflow: hidden;
+        }
+        .modal-video {
+          flex: 1 1 auto;
+          aspect-ratio: unset !important;
+          height: 0;
+        }
+        .modal-video iframe {
+          width: 100%; height: 100%;
+        }
+        .modal-info {
+          flex-shrink: 0;
+        }
+      }
       @keyframes slideUp {
         from { opacity: 0; transform: translateY(36px); }
         to   { opacity: 1; transform: none; }

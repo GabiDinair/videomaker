@@ -55,19 +55,15 @@ function PortfolioCard({ item, onClick }) {
 
 // ── Modal ─────────────────────────────────────────────────────────────────────
 function VideoModal({ item, onClose }) {
-  const embedUrl = `${item.videoUrl}?autoplay=1&rel=0`;
-  const isShort  = item.short;
+  const isYouTube = item.videoUrl.includes("youtube.com");
+  const embedUrl  = isYouTube ? `${item.videoUrl}?autoplay=1&rel=0` : item.videoUrl;
 
   return (
     <div className="modal-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="modal-box" style={{ maxWidth: isShort ? "400px" : "820px" }}>
+      <div className="modal-box" style={{ maxWidth: "820px" }}>
 
         {/* Video */}
-        <div style={{
-          position: "relative",
-          background: "#0a0a0a",
-          aspectRatio: isShort ? "9/16" : "16/9",
-        }}>
+        <div className="modal-video" style={{ position: "relative", background: "#0a0a0a", aspectRatio: "16/9" }}>
           <iframe
             src={embedUrl}
             title={item.title}
@@ -78,7 +74,7 @@ function VideoModal({ item, onClose }) {
         </div>
 
         {/* Info */}
-        <div style={{ padding: "1.25rem 1.5rem 1.5rem" }}>
+        <div className="modal-info" style={{ padding: "1.25rem 1.5rem 1.5rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
             <div>
               <p style={{
