@@ -42,7 +42,6 @@ export default function Diferencial() {
 
         <div
           ref={ref}
-          className={`fade-up ${inView ? "visible" : ""}`}
           className={`fade-up dif-label ${inView ? "visible" : ""}`}
           style={{ marginBottom: "3.5rem" }}
         >
