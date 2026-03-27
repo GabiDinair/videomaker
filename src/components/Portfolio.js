@@ -55,36 +55,48 @@ function PortfolioCard({ item, onClick }) {
 
 // ── Modal ─────────────────────────────────────────────────────────────────────
 function VideoModal({ item, onClose }) {
+  const embedUrl = `${item.videoUrl}?autoplay=1&rel=0`;
+  const isShort  = item.short;
+
   return (
     <div className="modal-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="modal-box">
-        <div style={{ position: "relative", background: "#0a0a0a", aspectRatio: "16/9" }}>
-          <video
-            src={item.videoUrl}
-            controls
-            autoPlay
-            style={{ width: "100%", height: "100%", display: "block" }}
+      <div className="modal-box" style={{ maxWidth: isShort ? "400px" : "820px" }}>
+
+        {/* Video */}
+        <div style={{
+          position: "relative",
+          background: "#0a0a0a",
+          aspectRatio: isShort ? "9/16" : "16/9",
+        }}>
+          <iframe
+            src={embedUrl}
+            title={item.title}
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowFullScreen
+            style={{ width: "100%", height: "100%", display: "block", border: "none" }}
           />
         </div>
-        <div style={{ padding: "1.5rem 2rem 2rem" }}>
+
+        {/* Info */}
+        <div style={{ padding: "1.25rem 1.5rem 1.5rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
             <div>
               <p style={{
                 fontFamily: "'DM Sans', sans-serif", fontSize: "0.68rem",
                 letterSpacing: "0.15em", textTransform: "uppercase",
-                color: theme.accent, marginBottom: "0.35rem",
+                color: theme.accent, marginBottom: "0.3rem",
               }}>
                 {item.category}
               </p>
               <h3 style={{
                 fontFamily: "'Cormorant Garamond', serif",
-                fontSize: "1.7rem", fontWeight: 400, color: theme.ink, lineHeight: 1.2,
+                fontSize: "1.5rem", fontWeight: 400, color: theme.ink, lineHeight: 1.2,
               }}>
                 {item.title}
               </h3>
               <p style={{
-                fontFamily: "'DM Sans', sans-serif", fontSize: "0.88rem",
-                color: theme.muted, marginTop: "0.5rem", lineHeight: 1.7, fontWeight: 300,
+                fontFamily: "'DM Sans', sans-serif", fontSize: "0.85rem",
+                color: theme.muted, marginTop: "0.4rem", lineHeight: 1.7, fontWeight: 300,
               }}>
                 {item.description}
               </p>
@@ -93,7 +105,7 @@ function VideoModal({ item, onClose }) {
               onClick={onClose}
               style={{
                 background: "none", border: `1px solid ${theme.border}`,
-                width: 38, height: 38, cursor: "pointer", flexShrink: 0,
+                width: 36, height: 36, cursor: "pointer", flexShrink: 0,
                 display: "flex", alignItems: "center", justifyContent: "center",
                 color: theme.ink, fontSize: "1.1rem", marginLeft: "1rem",
                 transition: "all 0.2s", borderRadius: "2px",
