@@ -124,8 +124,8 @@ export default function Portfolio() {
   const [modal, setModal] = useState(null);
 
   return (
-    <section id="portfolio" style={{ padding: "7rem 2rem", background: theme.warm }}>
-      <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
+    <section id="portfolio" style={{ padding: "4rem 2rem", background: theme.warm }}>
+      <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
 
         {/* Heading */}
         <div ref={ref} className={`fade-up ${inView ? "visible" : ""}`} style={{ marginBottom: "3.5rem" }}>
@@ -140,9 +140,9 @@ export default function Portfolio() {
 
         {/* Grid — 2 cols on mobile, 3 on tablet, 4 on desktop */}
         <style>{`
-          #portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+          #portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
           @media (min-width: 640px)  { #portfolio-grid { grid-template-columns: repeat(3, 1fr); } }
-          @media (min-width: 1024px) { #portfolio-grid { grid-template-columns: repeat(4, 1fr); } }
+          @media (min-width: 1024px) { #portfolio-grid { grid-template-columns: repeat(5, 1fr); } }
         `}</style>
         <div id="portfolio-grid">
           {portfolioItems.map((item, i) => (

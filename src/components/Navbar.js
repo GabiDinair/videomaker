@@ -2,6 +2,7 @@ import { theme } from "../constants/theme";
 
 const NAV_LINKS = [
   ["sobre",     "Sobre"],
+  ["servicos",  "Serviços"],
   ["portfolio", "Portfólio"],
   ["contato",   "Contato"],
 ];

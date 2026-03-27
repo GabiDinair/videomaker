@@ -5,6 +5,7 @@ import Hero from "./components/Hero";
 import Sobre from "./components/Sobre";
 import Portfolio from "./components/Portfolio";
 import Diferencial from "./components/Diferencial";
+import Servicos from "./components/Servicos";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
 
@@ -22,6 +23,7 @@ export default function App() {
         <Navbar />
         <Hero />
         <Sobre />
+        <Servicos />
         <Portfolio />
         <Diferencial />
         <CTA />

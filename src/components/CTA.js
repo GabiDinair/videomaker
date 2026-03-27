@@ -18,13 +18,13 @@ export default function CTA() {
   const [ref, inView] = useInView();
 
   return (
-    <section id="contato" style={{ padding: "8rem 2rem", background: theme.ink, textAlign: "center" }}>
+    <section id="contato" style={{ padding: "4.5rem 2rem", background: theme.ink, textAlign: "center" }}>
       <div ref={ref} className={`fade-up ${inView ? "visible" : ""}`}>
         <h2 style={{
           fontFamily: "'Cormorant Garamond', serif",
-          fontSize: "clamp(2.5rem, 6vw, 5rem)",
+          fontSize: "clamp(2rem, 4vw, 3.2rem)",
           fontWeight: 300, color: theme.cream,
-          lineHeight: 1.15, marginBottom: "2.5rem",
+          lineHeight: 1.15, marginBottom: "2rem",
         }}>
           Vamos contar{" "}
           <em style={{ color: theme.accent }}>a sua história?</em>
